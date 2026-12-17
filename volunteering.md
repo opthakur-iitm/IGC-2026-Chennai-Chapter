@@ -1,17 +1,11 @@
-[Home](README.md) · [Workshop](workshop.md)
+[Home](README.md) · [Team lessons](service/team.md) · [Registration album](photos/registration/)
 
-# Volunteer record
+# Registration and speaker assistance
 
-<details>
-<summary>Registration desk</summary>
+I helped keynote speakers and members of the Executive Committee and Organising Committee with registration and other conference procedures. I also took on additional tasks with the volunteer team.
 
-Describe the role, the kind of assistance provided and one practical lesson for future events. Omit attendee names and registration details.
+## For future volunteers
 
-</details>
-
-<details>
-<summary>Event coordination</summary>
-
-Describe one task shared with other volunteers and how the team coordinated the work.
-
-</details>
+- Confirm the latest programme and directions before the desk opens.
+- If an answer is uncertain, verify it with the coordinator.
+- Hand over unresolved requests through the official team channel. Keep registration records private.
